@@ -12,5 +12,4 @@ Este projeto visa ensinar conceitos fundamentais de Orientação a Objetos atrav
 
 ## 3. Arquivos do Projeto
 * [Baixar o arquivo do Alice] [https://github.com/Isadalp/Projeto-de-Software/blob/main/Atv1-Alice.bak.zip]
-* [Assistir ao Vídeo de Demonstração](cole_o_link_do_video_aqui)
-https://github.com/Isadalp/Projeto-de-Software/blob/main/Atv1-Alice.bak.zip
+* [Assistir ao Vídeo de Demonstração](https://github.com/Isadalp/Projeto-de-Software/blob/main/Grava%C3%A7%C3%A3o%20de%20tela%20de%2008-09-2026%2021%3A58%3A38.webm)
