@@ -9,3 +9,8 @@ Bem-vindo à wiki do projeto de Orientação a Objetos com Alice! Esta wiki cont
 ## Sobre o Projeto
 
 Este projeto visa ensinar conceitos fundamentais de Orientação a Objetos através da plataforma Alice, uma ferramenta educacional que permite visualizar e animar programas orientados a objetos de forma didática.
+
+## 3. Arquivos do Projeto
+* [Baixar o arquivo do Alice] [https://github.com/Isadalp/Projeto-de-Software/blob/main/Atv1-Alice.bak.zip]
+* [Assistir ao Vídeo de Demonstração](cole_o_link_do_video_aqui)
+https://github.com/Isadalp/Projeto-de-Software/blob/main/Atv1-Alice.bak.zip
