@@ -1,1 +1,11 @@
-Welcome to the Projeto-de-Software wiki!
+# Wiki - Orientação a Objetos com Alice
+Bem-vindo à wiki do projeto de Orientação a Objetos com Alice! Esta wiki contém toda a documentação sobre o projeto, incluindo planejamento, design e recursos educacionais.
+
+## Navegação
+**[Storyboard](Storyboard.md)** - Visualização da narrativa e fluxo do projeto
+**[Planejamento da Implementação](Planejamento-da-Implementacao.md)** - Cronograma e estratégia de desenvolvimento
+**[Arquivo do Projeto Alice](Arquivo-do-Projeto-Alice.md)** - Link e informações sobre o arquivo principal
+
+## Sobre o Projeto
+
+Este projeto visa ensinar conceitos fundamentais de Orientação a Objetos através da plataforma Alice, uma ferramenta educacional que permite visualizar e animar programas orientados a objetos de forma didática.
